@@ -1,5 +1,7 @@
 # Monitoring Stack
 
+[![CI](https://github.com/jainilpatelwork-lgtm/monitoring-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/jainilpatelwork-lgtm/monitoring-stack/actions/workflows/ci.yml)
+
 Network health checks collected by Prometheus and shown in a Grafana dashboard, all running in containers.
 
     exporter (Python)  <-  scraped by Prometheus  <-  queried by Grafana
