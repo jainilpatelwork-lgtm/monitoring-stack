@@ -4,6 +4,8 @@ Network health checks collected by Prometheus and shown in a Grafana dashboard, 
 
     exporter (Python)  <-  scraped by Prometheus  <-  queried by Grafana
 
+![Grafana dashboard] (docs/dashboard.png)
+
 ## What it does
 - A custom Python exporter runs ping and TCP checks in parallel and publishes them as Prometheus metrics
 - Prometheus scrapes the exporter every 15 seconds and evaluates a `TargetDown` alert rule
